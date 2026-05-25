@@ -1,1 +1,414 @@
-<p>Hello, World!</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adarsh's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header>
+        <nav class="nav-container">
+            <div class="logo"><span>AN | ADARSH NANERA</span></div>
+            <div class="links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#journey">Journey</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="contact-btn">Contact</a>
+            </div>
+            <div class="hamburg"><i class="fa-solid fa-bars"></i></div>
+        </nav>
+        <div class="dropdown">
+            <div class="dropdown-header">
+                <span class="logo"><span>AN</span></span>
+                <i class="fa-solid fa-xmark cancel"></i>
+            </div>
+            <div class="dropdown-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#journey">Journey</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="contact-btn">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO / HOME SECTION ==================== -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="content">
+                <h1 class="greeting">Hey, I'm <span>Adarsh</span></h1>
+                <div class="typewriter-container">
+                    <span class="static-txt"> </span>
+                    <span id="typewriter" class="dynamic-txt"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-desc">
+                    CSE Student at DEPSTAR (CHARUSAT) |<br> Exploring Data Science, Machine Learning, AI & Building Real-World Projects
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://facebook.com/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+                </div>
+                <div class="btn-group">
+                    <a href="myresume.pdf" download class="btn-download">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+            <div class="image">
+                <div class="image-bg-glow"></div>
+                <img src="main1.png" alt="Adarsh's Workspace Illustration" id="hero-img">
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section-container">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-card glass">
+                <div class="about-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+                <h3>My Story</h3>
+                <p>
+                    Hello! I'm Adarsh Nanera, a Computer Science Engineering Student at DEPSTAR (CHARUSAT). Honestly, my interest in AI/ML was never forced. It grew naturally from a love of math and logic that I've carried for as long as I can remember. I started dabbling in programming during my college years, and it quickly became clear that this was the path I wanted to pursue.
+                </p>
+                <p>
+                    When I realized that the same patterns and reasoning I enjoyed could be used to actually build intelligent things, the direction became obvious.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== JOURNEY / EDUCATION SECTION ==================== -->
+    <section id="journey" class="section-container bg-offset">
+        <div class="section-header">
+            <h2>My Journey</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="edu-cards-grid">
+
+            <!-- Card 1: School Education -->
+            <div class="edu-card glass">
+                <div class="edu-card-img-wrap">
+                    <img src="school-photo.jpg" alt="St. Xavier's High School" class="edu-card-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                    <div class="edu-card-img-fallback">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                </div>
+                <div class="edu-card-body">
+                    <span class="edu-tag school-tag">School Education</span>
+                    <h3 class="edu-card-title">The Imperial Science School - Dhoraji</h3>
+                    <p class="edu-card-board">State Board &nbsp;|&nbsp; 9th & 10th Standard</p>
+                    <div class="edu-stats-row">
+                        <div class="edu-stat-box">
+                            <span class="edu-stat-label">10th Grade</span>
+                            <span class="edu-stat-value">88%</span>
+                        </div>
+                    </div>
+                    <p class="edu-card-period"><i class="fa-regular fa-calendar"></i> 2012 – 2022</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Higher Secondary -->
+            <div class="edu-card glass">
+                <div class="edu-card-img-wrap">
+                    <img src="college-photo.jpg" alt="Royal College of Science and Commerce" class="edu-card-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                    <div class="edu-card-img-fallback">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                </div>
+                <div class="edu-card-body">
+                    <span class="edu-tag hsc-tag">Higher Secondary</span>
+                    <h3 class="edu-card-title">The Imperial Science School - Dhoraji</h3>
+                    <p class="edu-card-board">HSC Board &nbsp;|&nbsp; Science Stream</p>
+                    <div class="edu-stats-row">
+                        <div class="edu-stat-box">
+                            <span class="edu-stat-label">12th Grade</span>
+                            <span class="edu-stat-value">90.33%</span>
+                        </div>
+                        <div class="edu-stat-box highlight">
+                            <span class="edu-stat-label">Maths</span>
+                            <span class="edu-stat-value highlight-val">99/100</span>
+                        </div>
+                    </div>
+                    <p class="edu-card-period"><i class="fa-regular fa-calendar"></i> 2022 – 2024</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Higher Education -->
+            <div class="edu-card glass">
+                <div class="edu-card-img-wrap">
+                    <img src="university-photo.jpg" alt="CHARUSAT University" class="edu-card-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                    <div class="edu-card-img-fallback">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                </div>
+                <div class="edu-card-body">
+                    <span class="edu-tag uni-tag">Higher Education</span>
+                    <h3 class="edu-card-title">B.Tech in Computer Science &amp; Engineering</h3>
+                    <p class="edu-card-board">DEPSTAR &nbsp;—&nbsp; CHARUSAT University</p>
+                    <div class="edu-stats-row">
+                        <div class="edu-stat-box">
+                            <span class="edu-stat-label">Current CGPA</span>
+                            <span class="edu-stat-value">7.0</span>
+                        </div>
+                    </div>
+                    <p class="edu-card-period"><i class="fa-regular fa-calendar"></i> 2024 – 2028</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section-container">
+        <div class="section-header">
+            <h2>My Skills</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="skills-grid">
+            <!-- Skill Category 1: Programming -->
+            <div class="skill-card glass">
+                <div class="skill-category-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Programming</h3>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>C/C++</span><span>75%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Python</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Java</span><span>55%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 55%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>SQL</span><span>60%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 60%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>NoSQL</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Skill Category 2: Web Development -->
+            <div class="skill-card glass">
+                <div class="skill-category-icon"><i class="fa-solid fa-globe"></i></div>
+                <h3>Web Development</h3>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML5</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>CSS3</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JavaScript</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>PHP</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>React</span><span>55%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 55%;"></div></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Skill Category 3: Data Science & AI/ML -->
+            <div class="skill-card glass">
+                <div class="skill-category-icon"><i class="fa-solid fa-brain"></i></div>
+                <h3>Data Science & AI/ML</h3>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Data Science Lifecycle</span><span>75%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Data Cleaning</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>EDA</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Feature Engineering</span><span>55%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 55%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>ML Concepts</span><span>45%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 45%;"></div></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Skill Category 4: Tools & Technologies -->
+            <div class="skill-card glass">
+                <div class="skill-category-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3>Tools & Technologies</h3>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Git & GitHub</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Node.js / Express</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Jupyter Notebooks</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>VS Code</span><span>90%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MongoDB / MS SQL</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section-container bg-offset">
+        <div class="section-header">
+            <h2>My Projects</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card glass">
+                <div class="project-top">
+                  <img src="Portfolioimg.png" alt="My Portfolio" class="project-icon">
+            </div>
+                <div class="project-details">
+                    <span class="project-tag">Portfolio</span>
+                    <h3>My Personal Portfolio</h3>
+                    <p>A fully responsive personal portfolio website showcasing projects, skills, certifications, and contact information with modern UI design, smooth animations, and interactive sections built using HTML, CSS, and JavaScript.</p>
+                    <div class="project-tech">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+                        <a href="#" class="proj-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card glass">
+                <div class="project-top">
+    <img src="zkvault.png" alt="ZK-Vault" class="project-icon">
+</div>
+                <div class="project-details">
+                    <span class="project-tag">Web Application</span>
+                    <h3>Password Vault </h3>
+                    <p>A secure zero-knowledge password vault featuring client-side encryption, password risk analysis, JWT-based authentication, and encrypted credential management with modern cybersecurity practices.</p>
+                    <div class="project-tech">
+                        <span>React.js</span><span>Node.js</span><span>MongoDB Atlas</span><span>Web Crypto API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/jugalmehta12/ZK-Vault?utm_source=chatgpt.com" target="_blank" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+                        <a href="https://zk-vault-sgjg.onrender.com/vault.html?utm_source=chatgpt.com" class="proj-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+         
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section-container">
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-info glass">
+                <h3>Contact Information</h3>
+                <p>Feel free to reach out to me for project inquiries, freelance availability, or just to say hello!</p>
+                <div class="info-details">
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <span>Email Me</span>
+                            <a href="mailto:adarshnanera@gmail.com">adarshnanera@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <span>Call Me</span>
+                            <a href="tel:+919979291862">+91 99792 91862</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Location</span>
+                            <p>Jam Rojivada, Ta.Bhanvad, Dist.Devbhoomi Dwarka, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form glass">
+                <form id="portfolio-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" required placeholder=" " rows="5"></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Adarsh Nanera. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
