@@ -157,49 +157,4 @@ document.addEventListener("DOMContentLoaded", () => {
         typeEffect();
     }
 
-    // ==================== CONTACT FORM BACKEND CONNECTION ====================
-
-    const portfolioForm = document.getElementById("portfolio-form");
-
-    if (portfolioForm) {
-
-        portfolioForm.addEventListener("submit", async (e) => {
-
-            e.preventDefault();
-
-            const name = document.getElementById("name").value;
-            const email = document.getElementById("email").value;
-            const message = document.getElementById("message").value;
-
-            try {
-
-                const response = await fetch("http://localhost:5000/contact", {
-
-                    method: "POST",
-
-                    headers: {
-                        "Content-Type": "application/json"
-                    },
-
-                    body: JSON.stringify({
-                        name,
-                        email,
-                        message
-                    })
-                });
-
-                const data = await response.json();
-
-                alert(data.message);
-
-                portfolioForm.reset();
-
-            } catch (error) {
-
-                console.log(error);
-
-                alert("Failed to send message");
-            }
-        });
-    }
 });
