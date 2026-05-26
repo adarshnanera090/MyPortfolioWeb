@@ -1,193 +1,127 @@
 # 🌐 Adarsh Nanera — Personal Portfolio Website
+
 > A clean, responsive personal portfolio website built with pure **HTML**, **CSS**, and **JavaScript** — no frameworks, no build tools, no dependencies. Just handcrafted code.
-[![GitHub](https://img.shields.io/badge/GitHub-Adarsh_Nanera-181717?style=for-the-badge&logo=github)](https://github.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adarsh_Nanera-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/)
-[![Portfolio](https://img.shields.io/badge/Status-Complete-f59e0b?style=for-the-badge)](https://github.com/)
-[![Status](https://img.shields.io/badge/Status-Complete-f59e0b?style=for-the-badge)](https://github.com/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-adarshnanera090-181717?style=for-the-badge&logo=github)](https://github.com/adarshnanera090)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adarsh_Nanera-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nanera-adarsh)
+[![Status](https://img.shields.io/badge/Status-In_Development-f59e0b?style=for-the-badge)](https://github.com/adarshnanera090)
+
 ---
+
 ## ✨ Features
-- ⚡ **Typing animation** — Hero subtitle cycles dynamically through roles (*Aspiring AI/ML Engineer, Data Science Enthusiast, Tech Enthusiast*)
-- 📱 **Fully responsive** — Mobile hamburger navigation drawer, fluid grid layouts for all screen sizes
-- 🧭 **Sticky blur navbar** — Glassmorphism backdrop filter effect with a bottom border shadow
-- 🎓 **Education cards** — Modern cards detailing CGPA, board percentages, and maths highlights (99/100 in Maths)
-- 📊 **Skills progress metrics** — Visual indicators for Programming, Web Development, Data Science & AI/ML, and Tools
-- 📂 **Projects grid** — Showcases My Personal Portfolio and ZK-Vault (a Zero-Knowledge Password Vault with Client-Side AES-GCM encryption)
-- 📩 **Contact form + social links** — Connect via email, phone call, or location card, with an interactive message submission panel
-- ⚡ **Typing animation** — Hero subtitle cycles dynamically using JavaScript
-- 📱 **Fully responsive** — Mobile menu dropdown, fluid layouts for all devices
-- 🧭 **Sticky blur navbar** — Glassmorphism effect with shadow scroll detection
-- 🎓 **Education timeline** — Card-based grid showcasing academic achievements
-- 📊 **Skills progress indicators** — Progress metrics for 4 technical categories
-- 📂 **Projects showcase** — Showcase grid featuring My Personal Portfolio and ZK-Vault password manager
+
+- ⚡ **Typing animation** — Hero cycles through "Aspiring AI/ML Engineer", "Data Science Enthusiast", "Tech Enthusiast"
+- 📱 **Fully responsive** — mobile hamburger menu, fluid grid for all screen sizes
+- 🧭 **Active nav highlighting** — navbar link updates automatically based on scroll position
+- 🎓 **Education journey** — card layout with real stats (CGPA, grades, Maths score)
+- 📊 **Skills section** — 4 categorized cards with animated progress bars
+- 🚀 **Projects showcase** — real project cards with live demo & GitHub links
+- 🌫️ **Glassmorphism UI** — frosted glass cards and backdrop blur throughout
+- 📩 **Contact form + social links** — email, LinkedIn, GitHub, Facebook in one section
+
 ---
+
 ## 🗂️ Project Structure
-```text
-portfolio/
-│── index.html                          # Main single-page HTML file
-│── README.md                           # You are here (this file)
-│── .gitignore                          # Git ignore guidelines
-│── main1.png                           # Workspace banner illustration image
-│── Portfolioimg.png                    # Portfolio project card thumbnail
-│── zkvault.png                         # ZK-Vault project card thumbnail
-│── README.md                           # You are here
-│── myresume.pdf                        # Downloadable resume PDF
-│── style.css                           # Standard, readable CSS stylesheet
-└── script.js                           # Core JS (typewriter effect, mobile navigation drawer)
-│── style.css                           # Indented CSS stylesheet
-└── script.js                           # Typewriter effect & mobile nav script
+
 ```
+portfolio/
+│── index.html              # Main single-page HTML file
+│── style.css               # All styles — layout, animations, responsive
+│── script.js               # Navbar scroll, typewriter, mobile menu
+│── README.md               # You are here
+│── myresume.pdf            # Downloadable resume
+│── main1.png               # Hero section illustration
+│── Portfolioimg.png        # My Portfolio project thumbnail
+│── zkvault.png             # ZK-Vault project thumbnail
+│── school-photo.jpg        # School image (Journey section)
+│── college-photo.jpg       # College image (Journey section)
+└── university-photo.jpg    # University image (Journey section)
+```
+
 ---
+
 ## 📋 Sections
-|
-#
-|
- Section 
-|
- What's Inside 
-|
-|
+
+| # | Section | What's Inside |
+|---|---------|---------------|
+| 1 | **Navbar** | Sticky, scroll-aware active links, blur effect, mobile hamburger |
+| 2 | **Hero** | Greeting, typewriter animation, social links, resume download |
+| 3 | **About Me** | Personal story and background |
+| 4 | **Journey** | Education cards — School → HSC → B.Tech with stats |
+| 5 | **Skills** | Programming, Web Dev, Data Science & AI/ML, Tools |
+| 6 | **Projects** | My Portfolio, ZK-Vault Password Manager |
+| 7 | **Contact** | Email, phone, location + contact form |
+| 8 | **Footer** | Social links © 2026 |
+
 ---
-|
+
+## 🛠️ Tech Stack
+
+| Technology | Role |
+|------------|------|
+| **HTML5** | Semantic page structure |
+| **CSS3** | Flexbox & Grid, glassmorphism, animations, responsive design |
+| **Vanilla JavaScript** | Typewriter effect, scroll-active navbar, mobile menu |
+| **Google Fonts** | Poppins (300–800) — loaded via CDN |
+| **Font Awesome 6** | All icons via CDN |
+
+> ✅ **Zero frameworks. Zero build steps. Zero npm installs.** Open `index.html` and it works.
+
 ---
-|
+
+## 🚀 Projects Showcased
+
+### 1. 🌐 My Personal Portfolio
+A fully responsive personal portfolio website with modern UI, smooth animations, and interactive sections.  
+**Stack:** HTML5 · CSS3 · JavaScript · Responsive Design  
+**Repo:** [MyPortfolioWeb](https://github.com/adarshnanera090/MyPortfolioWeb.git)
+
+### 2. 🔐 ZK-Vault — Password Vault
+A secure zero-knowledge password vault with client-side encryption, password risk analysis, and JWT-based authentication.  
+**Stack:** React.js · Node.js · MongoDB Atlas · Web Crypto API  
+**Repo:** [ZK-Vault](https://github.com/jugalmehta12/ZK-Vault) &nbsp;|&nbsp; **Live:** [zk-vault-sgjg.onrender.com](https://zk-vault-sgjg.onrender.com/vault.html)
+
 ---
-|
-|
- 1 
-|
-**
-Navbar
-**
-|
- Sticky glassmorphism header, logo branding, and mobile hamburger drawer 
-|
-|
- 2 
-|
-**
-Hero
-**
-|
- Welcome greeting, typewriter loop text, tagline, download resume, and main visual 
-|
-|
- 3 
-|
-**
-About Me
-**
-|
- Background story detailing interest origins in logic, math, and AI/ML systems 
-|
-|
- 4 
-|
-**
-Journey
-**
-|
- Card-based grid showcasing academic achievements, grades, and calendar periods 
-|
-|
- 5 
-|
-**
-Skills
-**
-|
- Visual grid of 4 core categories containing 5 technical skill progress bars each 
-|
-|
- 6 
-|
-**
-Projects
-**
-|
- Showcase grid containing portfolio and ZK-Vault fullstack password manager 
-|
-|
- 7 
-|
-**
-Contact
-**
-|
- Side-by-side card detailing contact endpoints and interactive inputs form 
-|
-|
- 1 
-|
-**
-Navbar
-**
-|
- Sticky header, logo branding, and hamburger drawer 
-|
-|
- 2 
-|
-**
-Hero
-**
-|
- Typewriter loop text, tagline, download resume, and illustration 
-|
-|
- 3 
-|
-**
-About Me
-**
-|
- Background story detailing interest origins in logic, math, and AI/ML 
-|
-|
- 4 
-|
-**
-Journey
-**
-|
- Card-based grid showcasing academic scores and periods 
-|
-|
- 5 
-|
-**
-Skills
-**
-|
- Visual grid of technical skills progress bars 
-|
-|
- 6 
-|
-**
-Projects
-**
-|
- Showcase grid containing portfolio and ZK-Vault password manager 
-|
-|
- 7 
-|
-**
-Contact
-**
-|
- Contact details and interactive submission panel 
-|
+
+## 🎓 Education Journey
+
+| Stage | Institution | Board | Result |
+|-------|-------------|-------|--------|
+| 9th & 10th | The Imperial Science School, Dhoraji | State Board | 88% |
+| 11th & 12th | The Imperial Science School, Dhoraji | HSC Board — Science | 90.33% · Maths 99/100 |
+| B.Tech CSE | DEPSTAR, CHARUSAT University | — | CGPA 7.0 (2024–2028) |
+
 ---
-## ⚙️ Local Development Setup
-To run this project locally:
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/your-username/portfolio-website.git
-   cd portfolio-website
-   ```
-2. **Add your assets:**
-   - Put your resume PDF in the directory and rename it to `myresume.pdf`.
-   - Replace project thumbnail images (`Portfolioimg.png`, `zkvault.png`) and the school photos (`school-photo.jpg`, `college-photo.jpg`, `university-photo.jpg`) with your own assets (or let them fallback gracefully to the default vector icons).
-3. **Open the website:**
-   - Double-click `index.html` to open it in your browser, or run with VS Code **Live Server**.
+
+## 🎨 Design System
+
+| Token | Value |
+|-------|-------|
+| Background | `#fff8f0` |
+| Primary Color | `#6d4300` |
+| Accent Color | `#b74d0e` |
+| Text – Main | `#1a1a1a` |
+| Text – Muted | `#6b6b6b` |
+| Font | Poppins 300–800 |
+| Transition | `all 0.3s ease` |
+
+---
+
+## 📬 Contact
+
+| Platform | Link |
+|----------|------|
+| 📧 Email | adarshnanera@gmail.com |
+| 📞 Phone | +91 99792 91862 |
+| 🐙 GitHub | [adarshnanera090](https://github.com/adarshnanera090) |
+| 💼 LinkedIn | [nanera-adarsh](https://www.linkedin.com/in/nanera-adarsh) |
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+Designed & Built by **Adarsh Nanera** © 2026
