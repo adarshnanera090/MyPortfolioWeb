@@ -1,37 +1,183 @@
-# 🌟 Adarsh's Personal Portfolio Website
-A modern, highly responsive, and premium personal portfolio website. Crafted using semantic HTML5, custom styled CSS3, and interactive vanilla JavaScript, this project features a warm amber/chocolate color theme, glassmorphic cards, and beautiful transitions.
----
-## 🚀 Live Demo & Repository
-- **GitHub Repository**: `https://github.com/your-username/portfolio-website` (Replace with your actual repo url)
-- **Hosted Link (GitHub Pages)**: `https://your-username.github.io/portfolio-website/` (Replace with your actual Pages url)
+# 🌐 Adarsh Nanera — Personal Portfolio Website
+> A clean, responsive personal portfolio website built with pure **HTML**, **CSS**, and **JavaScript** — no frameworks, no build tools, no dependencies. Just handcrafted code.
+[![GitHub](https://img.shields.io/badge/GitHub-Adarsh_Nanera-181717?style=for-the-badge&logo=github)](https://github.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adarsh_Nanera-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/)
+[![Portfolio](https://img.shields.io/badge/Status-Complete-f59e0b?style=for-the-badge)](https://github.com/)
+[![Status](https://img.shields.io/badge/Status-Complete-f59e0b?style=for-the-badge)](https://github.com/)
 ---
 ## ✨ Features
-- **💫 Custom JavaScript Typewriter Effect**: Cycles smoothly through multiple professional titles like *Developer, Designer, Freelancer*.
-- **📱 Fluid Responsiveness**: Designed using modern layout engines (CSS Flexbox and CSS Grid) to scale from small mobile viewports to large desktop screens.
-- **🧭 Dynamic Navigation Tracking**: Active links are automatically highlighted as the user scrolls through different sections.
-- **📂 Journey / Timeline Section**: A styled vertical timeline tracking schooling history (1st-10th standard), higher secondary college (11th-12th standard), and undergraduate studies.
-- **📊 Skills Grid**: Interactive categories highlighting technical proficiencies with progress bars.
-- **📁 Projects Showcase**: Clean cards showcasing coding works, incorporating hover scale transforms and custom badges.
-- **✉️ Contact Form**: Sleek contact input panel utilizing modern Material Design-style floating labels.
+- ⚡ **Typing animation** — Hero subtitle cycles dynamically through roles (*Aspiring AI/ML Engineer, Data Science Enthusiast, Tech Enthusiast*)
+- 📱 **Fully responsive** — Mobile hamburger navigation drawer, fluid grid layouts for all screen sizes
+- 🧭 **Sticky blur navbar** — Glassmorphism backdrop filter effect with a bottom border shadow
+- 🎓 **Education cards** — Modern cards detailing CGPA, board percentages, and maths highlights (99/100 in Maths)
+- 📊 **Skills progress metrics** — Visual indicators for Programming, Web Development, Data Science & AI/ML, and Tools
+- 📂 **Projects grid** — Showcases My Personal Portfolio and ZK-Vault (a Zero-Knowledge Password Vault with Client-Side AES-GCM encryption)
+- 📩 **Contact form + social links** — Connect via email, phone call, or location card, with an interactive message submission panel
+- ⚡ **Typing animation** — Hero subtitle cycles dynamically using JavaScript
+- 📱 **Fully responsive** — Mobile menu dropdown, fluid layouts for all devices
+- 🧭 **Sticky blur navbar** — Glassmorphism effect with shadow scroll detection
+- 🎓 **Education timeline** — Card-based grid showcasing academic achievements
+- 📊 **Skills progress indicators** — Progress metrics for 4 technical categories
+- 📂 **Projects showcase** — Showcase grid featuring My Personal Portfolio and ZK-Vault password manager
 ---
-## 🛠️ Tech Stack & Assets
-- **Structure**: HTML5 (Semantic elements)
-- **Styling**: Vanilla CSS3 (Custom properties, grid, flexbox, glassmorphic design)
-- **Behavior**: JavaScript (ES6+ for typewriter logic, scroll tracking, mobile responsive drawer)
-- **Typography**: [Google Fonts (Poppins)](https://fonts.google.com/specimen/Poppins)
-- **Icons**: [FontAwesome 6 Icons](https://fontawesome.com/)
----
-## 📂 Project Structure
+## 🗂️ Project Structure
 ```text
-portfolio-website/
-├── index.html       # Main HTML structural file
-├── style.css        # Stylesheet containing responsive designs & animations
-├── script.js        # JavaScript code for typewriting and mobile actions
-├── main.png         # Developer/Workspace illustration image
-├── resume.pdf       # Place your downloadable resume PDF here!
-├── .gitignore       # Git ignore rules
-└── README.md        # Project guide (this file)
+portfolio/
+│── index.html                          # Main single-page HTML file
+│── README.md                           # You are here (this file)
+│── .gitignore                          # Git ignore guidelines
+│── main1.png                           # Workspace banner illustration image
+│── Portfolioimg.png                    # Portfolio project card thumbnail
+│── zkvault.png                         # ZK-Vault project card thumbnail
+│── README.md                           # You are here
+│── myresume.pdf                        # Downloadable resume PDF
+│── style.css                           # Standard, readable CSS stylesheet
+└── script.js                           # Core JS (typewriter effect, mobile navigation drawer)
+│── style.css                           # Indented CSS stylesheet
+└── script.js                           # Typewriter effect & mobile nav script
 ```
+---
+## 📋 Sections
+|
+#
+|
+ Section 
+|
+ What's Inside 
+|
+|
+---
+|
+---
+|
+---
+|
+|
+ 1 
+|
+**
+Navbar
+**
+|
+ Sticky glassmorphism header, logo branding, and mobile hamburger drawer 
+|
+|
+ 2 
+|
+**
+Hero
+**
+|
+ Welcome greeting, typewriter loop text, tagline, download resume, and main visual 
+|
+|
+ 3 
+|
+**
+About Me
+**
+|
+ Background story detailing interest origins in logic, math, and AI/ML systems 
+|
+|
+ 4 
+|
+**
+Journey
+**
+|
+ Card-based grid showcasing academic achievements, grades, and calendar periods 
+|
+|
+ 5 
+|
+**
+Skills
+**
+|
+ Visual grid of 4 core categories containing 5 technical skill progress bars each 
+|
+|
+ 6 
+|
+**
+Projects
+**
+|
+ Showcase grid containing portfolio and ZK-Vault fullstack password manager 
+|
+|
+ 7 
+|
+**
+Contact
+**
+|
+ Side-by-side card detailing contact endpoints and interactive inputs form 
+|
+|
+ 1 
+|
+**
+Navbar
+**
+|
+ Sticky header, logo branding, and hamburger drawer 
+|
+|
+ 2 
+|
+**
+Hero
+**
+|
+ Typewriter loop text, tagline, download resume, and illustration 
+|
+|
+ 3 
+|
+**
+About Me
+**
+|
+ Background story detailing interest origins in logic, math, and AI/ML 
+|
+|
+ 4 
+|
+**
+Journey
+**
+|
+ Card-based grid showcasing academic scores and periods 
+|
+|
+ 5 
+|
+**
+Skills
+**
+|
+ Visual grid of technical skills progress bars 
+|
+|
+ 6 
+|
+**
+Projects
+**
+|
+ Showcase grid containing portfolio and ZK-Vault password manager 
+|
+|
+ 7 
+|
+**
+Contact
+**
+|
+ Contact details and interactive submission panel 
+|
 ---
 ## ⚙️ Local Development Setup
 To run this project locally:
@@ -41,29 +187,7 @@ To run this project locally:
    cd portfolio-website
    ```
 2. **Add your assets:**
-   - Put your resume PDF in this folder and rename it to `resume.pdf`.
-   - Replace `main.png` with your portrait or preferred banner picture if needed.
+   - Put your resume PDF in the directory and rename it to `myresume.pdf`.
+   - Replace project thumbnail images (`Portfolioimg.png`, `zkvault.png`) and the school photos (`school-photo.jpg`, `college-photo.jpg`, `university-photo.jpg`) with your own assets (or let them fallback gracefully to the default vector icons).
 3. **Open the website:**
-   - Double click `index.html` to open it in your browser, or
-   - Use VS Code extension **Live Server** to run it with hot-reload features.
----
-## 🌐 Deploy to GitHub Pages
-You can host this website online for free using GitHub Pages:
-1. Create a new repository on GitHub named `portfolio-website`.
-2. Push this project code to your repository:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: Complete portfolio website"
-   git branch -M main
-   git remote add origin https://github.com/your-username/portfolio-website.git
-   git push -u origin main
-   ```
-3. On GitHub, navigate to your repository **Settings** tab.
-4. Click on **Pages** in the left sidebar.
-5. Under **Build and deployment**, set Source to **Deploy from a branch**.
-6. Select the branch as `main` (or `master`) and click **Save**.
-7. In a minute, your website will be live at `https://your-username.github.io/portfolio-website/`.
----
-## 📝 License
-This project is open-source and available under the [MIT License](LICENSE). Feel free to customize and make it your own!
+   - Double-click `index.html` to open it in your browser, or run with VS Code **Live Server**.
